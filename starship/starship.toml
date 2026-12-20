@@ -1,0 +1,5 @@
+# Managed by github.com/qrider71/dotfiles
+add_newline = false
+
+[container]
+format = '[⬢ $name]($style) '

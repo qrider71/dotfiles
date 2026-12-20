@@ -1,0 +1,10 @@
+# Managed by github.com/qrider71/dotfiles – included via include.path
+[user]
+	name = Markus Reith
+	email = 8081087+qrider71@users.noreply.github.com
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
+[fetch]
+	prune = true
