@@ -21,3 +21,7 @@ Beim Erstellen eines Dev Containers wird das Repo nach `~/dotfiles` geklont und 
 - Maschinenlokale Ergänzungen gehören in `~/.zshrc.local` (nicht versioniert).
 
 Keine Secrets in diesem Repository.
+
+## Secret Scanning
+
+Versionierter Git-Hook `.githooks/pre-commit` (gitleaks 8.30.1, lokal oder via Docker) blockiert Commits mit Secrets. Nach dem Klonen einmalig aktivieren: `git config core.hooksPath .githooks`.
